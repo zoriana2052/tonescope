@@ -1,6 +1,6 @@
 # ToneScope 0.1.0 — DTMF laboratory
 
-Independent desktop DTMF tool for local audio and authorized test signals. No network features, no radio control, no automatic collection of radio identifiers. English GUI. Developed with ChatGPT (Zoriana project persona); concept and hardware testing: Vitalii. This is a first development preview, not a certified telecommunications test instrument.
+Independent desktop DTMF tool for local audio and authorized test signals. No network features, no radio control, no automatic collection of radio identifiers. English GUI. This is a first development preview, not a certified telecommunications test instrument.
 
 ## Quick start
 
